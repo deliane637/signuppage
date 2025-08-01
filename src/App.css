@@ -1,0 +1,264 @@
+/* Styles de base */
+:root {
+  --primary-color: #151416;
+  --secondary-color: #2D2D2E;
+  --text-color: #1e293b;
+  --light-gray: #f1f5f9;
+  --medium-gray: #e2e8f0;
+  --dark-gray: #2D2D2E;
+  --white: #151416;
+  --black: #000000;
+  --red: red;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+  font-family: Grand Hotel, cursive;
+  font-weight: regular;
+}
+
+body {
+  background-color: var(--primary-gray);
+  color: var(--text-color);
+  text-align: center;
+}
+
+.flearnaxy-container{
+  width: auto;
+  background-color: var(--primary-color);
+  height: 850px;
+  border-color: var(--red);
+}
+
+/* Header */
+.flearnaxy-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.flearnaxy-contain{
+  /* padding-left: 50px; */
+  
+}
+.flearimg{
+  border-radius: 20px;
+}
+
+.logo-container {
+  height: 50px;
+}
+
+.logo {
+  height: 100%;
+  width: auto;
+  border-radius: 100px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: auto;
+}
+
+.search-bar input {
+  flex: 1;
+  width:500px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--medium-gray);
+  border-radius: 20px;
+  outline: none;
+  margin: 1px 250px;
+}
+
+.search-button {
+  padding: 0.5rem 1rem;
+  background-color: var(--primary-color);
+  color: var(--white);
+  /* border: none; */
+  border-radius: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+/* Contenu principal */
+
+.flearsignup{
+  margin: 20px;
+  border-radius: 20px;
+}
+
+.signup-content {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.signup-title {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  text-align: center;
+
+}
+
+/* Formulaire */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.section-title {
+  font-size: 1rem;
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+.name-fields {
+  display: flex;
+  gap: 1rem;
+}
+
+.name-fields input {
+  flex: 1;
+}
+
+input {
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--medium-gray);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--medium-gray);
+  margin: 1rem 0;
+}
+
+.signup-button {
+  padding: 1rem;
+  background: linear-gradient(135deg, #6e8efb, #a777e3, #ff6b6b);  color: var(--medium-gray);
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.signup-button:hover {
+  background-color: #5b21b6;
+}
+
+.captcha-text {
+  text-align: center;
+  font-family: Grand Hotel;
+  color: var(--dark-gray);
+  margin-top: 1rem;
+  size: 50px;
+}
+
+/* Connexion via réseaux sociaux */
+.social-login {
+  margin-top: 2rem;
+}
+
+.social-text {
+  text-align: center;
+  color: var(--dark-gray);
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.social-text::before,
+.social-text::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 30%;
+  height: 1px;
+  background-color: var(--medium-gray);
+}
+
+.social-text::before {
+  left: 0;
+}
+
+.social-text::after {
+  right: 0;
+}
+
+.social-buttons {
+  /* display: flex; */
+  gap: 1rem;
+  justify-content: center;
+  width: 150px;
+}
+
+.social-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--medium-gray);
+  border-radius: 4px;
+  background-color: var(--white);
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 400px;
+  margin-top: 50px;
+}
+
+.social-button:hover {
+  background-color: var(--light-gray);
+}
+
+.social-icon {
+  height: 20px;
+  width: auto;
+}
+
+.apple .social-icon {
+  filter: brightness(0);
+}
+
+.signin1{
+  padding-left: 1px;
+}
+.signup1{
+  padding-left: 50px;
+}
+
+fieldset{
+  border-radius: 50px;
+  width:95px;
+  height: 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #6e8efb, #a777e3, #ff6b6b);
+}
